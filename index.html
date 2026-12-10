@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f766e">
+<title>أساسيات الكمبيوتر — الحصة الأولى</title>
+<style>
+  :root{
+    --bg:#f6f4ef; --card:#ffffff; --ink:#191919; --muted:#5d5a53;
+    --line:#e5dfd3; --accent:#0f766e; --accent-soft:#e6f2f0;
+    --warn:#8a4b00; --warn-bg:#fff4e2;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI", Tahoma, "Noto Naskh Arabic", "Traditional Arabic", Arial, sans-serif;
+    font-size:17px; line-height:1.9;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:0 16px}
+  header.hero{
+    background:linear-gradient(160deg,#0f766e,#115e59 60%,#0b4a46);
+    color:#fff; padding:30px 0 26px; margin-bottom:18px;
+  }
+  .kicker{margin:0 0 6px; font-size:14px; letter-spacing:.02em; opacity:.9}
+  h1{margin:0; font-size:28px; line-height:1.35}
+  .sub{margin:8px 0 0; font-size:16px; opacity:.95}
+  .teacher{margin:14px 0 0; font-size:15px; padding-top:12px; border-top:1px solid rgba(255,255,255,.28)}
+  h2{
+    font-size:20px; margin:30px 0 10px; padding-inline-start:12px;
+    border-inline-start:5px solid var(--accent); line-height:1.5;
+  }
+  h3{font-size:17px; margin:18px 0 6px}
+  p{margin:10px 0}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin:12px 0}
+  table{width:100%; border-collapse:collapse; margin:12px 0; background:var(--card);
+    border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:16px}
+  caption{caption-side:top; text-align:start; font-size:15px; color:var(--muted); padding-bottom:6px}
+  th,td{padding:10px 12px; text-align:start; border-bottom:1px solid var(--line); vertical-align:top}
+  th{background:var(--accent-soft); font-weight:700; color:#0b4a46}
+  tr:last-child td{border-bottom:0}
+  ul,ol{padding-inline-start:22px; margin:10px 0}
+  li{margin:6px 0}
+  .note{background:var(--warn-bg); border:1px solid #f0d7ae; color:var(--warn); border-radius:12px; padding:12px 14px; margin:14px 0}
+  .note strong{color:#6b3a00}
+  .gold{background:var(--accent-soft); border:1px solid #bcdcd7; border-radius:12px; padding:12px 14px; margin:14px 0}
+  .keys{display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; padding:0; list-style:none}
+  .keys li{margin:0; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:15px}
+  .keys kbd{font-family:inherit; font-weight:700; color:#0b4a46; background:var(--accent-soft);
+    border:1px solid #bcdcd7; border-radius:6px; padding:1px 7px; margin-inline-end:6px; font-size:14px}
+  .ex{background:var(--card); border:1px solid var(--line); border-inline-start:5px solid var(--accent);
+    border-radius:12px; padding:12px 14px; margin:12px 0}
+  .ex h3{margin:0 0 4px; font-size:16px}
+  .ex p{margin:4px 0}
+  .check{display:flex; gap:10px; align-items:flex-start; background:var(--card);
+    border:1px solid var(--line); border-radius:12px; padding:11px 13px; margin:8px 0; cursor:pointer}
+  .check input{margin-top:8px; width:20px; height:20px; accent-color:var(--accent); flex:0 0 auto}
+  .check span{flex:1}
+  .check input:checked + span{color:var(--muted); text-decoration:line-through}
+  .num{color:var(--accent); font-weight:700}
+  footer{margin:34px 0 0; padding:18px 0 30px; border-top:1px solid var(--line);
+    color:var(--muted); font-size:14px; text-align:center}
+  a{color:var(--accent)}
+  @media (max-width:430px){
+    body{font-size:16px}
+    h1{font-size:24px}
+    th,td{padding:9px 10px}
+    table{font-size:15px}
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">الحصة الأولى · ٦٠ دقيقة</p>
+    <h1>أساسيات الكمبيوتر</h1>
+    <p class="sub">من أول زر التشغيل لحد التصفح الآمن</p>
+    <p class="teacher">المستر أشرف نصر · مدرس حاسوب</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h2>خطة الحصة</h2>
+  <table>
+    <thead>
+      <tr><th>المحطة</th><th>الوقت</th><th>إيه اللي فيها</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>١ · الجهاز ومكوناته</td><td>١٥ دقيقة</td><td>اللي بنلمسه، وجوه الصندوق، وإيه اللي بيشغّله</td></tr>
+      <tr><td>٢ · سطح المكتب والبرامج</td><td>١٠ دقايق</td><td>سطح المكتب، وتشغيل برنامج وقفله</td></tr>
+      <tr><td>٣ · الملفات والمجلدات</td><td>١٥ دقيقة</td><td>الملف والمجلد، وأسماء الملفات، والنسخ واللصق</td></tr>
+      <tr><td>٤ · الإنترنت بأمان</td><td>١٥ دقيقة</td><td>المتصفح والبحث، و٦ قواعد للأمان</td></tr>
+      <tr><td>٥ · مراجعة وتقفيل</td><td>٥ دقايق</td><td>أسئلة سريعة وواجب البيت</td></tr>
+    </tbody>
+  </table>
+
+  <h2>١ · الجهاز ومكوناته</h2>
+  <p>الكمبيوتر بيشتغل بترتيب ثابت: أنت بتديه أمر، هو بينفذه، وأنت بتشوف النتيجة. أي حاجة بتعملها على الجهاز ماشية على الترتيب ده.</p>
+
+  <h3>اللي بنلمسه في الجهاز</h3>
+  <table>
+    <thead><tr><th>الجزء</th><th>وظيفته بكلام بسيط</th></tr></thead>
+    <tbody>
+      <tr><td>الشاشة</td><td>بتوريك النتيجة</td></tr>
+      <tr><td>الكيبورد</td><td>بتكتب وتأمر</td></tr>
+      <tr><td>الماوس</td><td>بتختار وتحرك</td></tr>
+      <tr><td>وحدة النظام (الصندوق)</td><td>جواه العقل اللي بينفذ</td></tr>
+      <tr><td>السماعات</td><td>بتسمع الصوت</td></tr>
+      <tr><td>الكاميرا والميكروفون</td><td>بيهم تشارك في الحصة أونلاين</td></tr>
+    </tbody>
+  </table>
+
+  <h3>جوه الصندوق: ٣ حاجات مهمة</h3>
+  <table>
+    <thead><tr><th>الجزء</th><th>بيفضل فيه إيه</th><th>تشبيه</th></tr></thead>
+    <tbody>
+      <tr><td>المعالج</td><td>بينفذ الأوامر</td><td>زي الطالب اللي بيحل المسألة</td></tr>
+      <tr><td>الذاكرة (RAM)</td><td>الشغل المفتوح دلوقتي</td><td>زي الورق اللي على المكتب</td></tr>
+      <tr><td>التخزين (هارد أو SSD)</td><td>الملفات المحفوظة</td><td>زي الدولاب اللي بتحفظ فيه</td></tr>
+    </tbody>
+  </table>
+  <div class="note">
+    <strong>مهم:</strong> لو فصلت الكهربا فجأة، اللي في الذاكرة بيضيع، واللي متحفظ في التخزين بيفضل. عشان كده بنحفظ الشغل أول بأول.
+  </div>
+
+  <h3>إيه اللي بيخلي الجهاز يشتغل؟</h3>
+  <ul>
+    <li><strong>الكهربا أو البطارية:</strong> من غيرها مفيش تشغيل.</li>
+    <li><strong>نظام التشغيل (ويندوز):</strong> الوسيط بينك وبين الجهاز.</li>
+    <li><strong>البرامج:</strong> وورد، المتصفح، الرسام، مشغل الفيديو.</li>
+  </ul>
+  <p>الجهاز من غير نظام تشغيل زي عربية من غير سوّاق: موجودة، بس مش ماشية.</p>
+
+  <h2>٢ · سطح المكتب والبرامج</h2>
+  <table>
+    <thead><tr><th>العنصر</th><th>بتلاقي فيه إيه</th></tr></thead>
+    <tbody>
+      <tr><td>الأيقونات</td><td>اختصارات للبرامج والملفات</td></tr>
+      <tr><td>شريط المهام</td><td>البرامج المفتوحة دلوقتي</td></tr>
+      <tr><td>زر ابدأ</td><td>كل البرامج والإعدادات</td></tr>
+      <tr><td>سلة المحذوفات</td><td>الملفات الممسوحة</td></tr>
+    </tbody>
+  </table>
+  <p>تشغيل برنامج: من زر ابدأ أو بكليك مزدوجة على الأيقونة. والقفل الصح من داخل البرنامج، وبعدها ابدأ ← إيقاف التشغيل.</p>
+
+  <h2>٣ · الملفات والمجلدات</h2>
+  <p>الملف ورقة فيها شغل واحد. المجلد درج أو شنطة فيها ملفات ومجلدات. اسم الملف الواضح بيوفر وقت كبير بعدين.</p>
+  <table>
+    <thead><tr><th>النوع</th><th>بينتهي بـ</th><th>مثال</th></tr></thead>
+    <tbody>
+      <tr><td>مستند</td><td>DOCX</td><td>واجب الرياضيات</td></tr>
+      <tr><td>صورة</td><td>JPG</td><td>صورة المشروع</td></tr>
+      <tr><td>فيديو</td><td>MP4</td><td>شرح الدرس</td></tr>
+      <tr><td>صوت</td><td>MP3</td><td>تسجيل القراية</td></tr>
+    </tbody>
+  </table>
+
+  <h3>النسخ واللصق</h3>
+  <p><strong>Ctrl + C</strong> بينسخ، و<strong>Ctrl + V</strong> بيلزق. الأصل بيفضل مكانه.</p>
+  <p>القص (<strong>Ctrl + X</strong>) بينقل الملف، و<strong>Ctrl + Z</strong> بيرجعك خطوة لورا لو غلطت.</p>
+
+  <h3>أهم ٧ مفاتيح</h3>
+  <ul class="keys">
+    <li><kbd>Enter</kbd>ينفذ الأمر أو ينزل سطر جديد</li>
+    <li><kbd>Space</kbd>مسافة</li>
+    <li><kbd>Backspace</kbd>يمسح اللي قبله</li>
+    <li><kbd>Shift</kbd>حرف كبير أو الرمز اللي فوق</li>
+    <li><kbd>Ctrl + C / V</kbd>نسخ ولصق</li>
+    <li><kbd>Ctrl + Z</kbd>تراجع عن آخر خطوة</li>
+    <li><kbd>مفتاح ويندوز</kbd>يفتح قائمة ابدأ</li>
+  </ul>
+
+  <h2>٤ · الإنترنت بأمان</h2>
+  <p>الإنترنت شبكة بتوصل جهازك بمواقع في العالم. المتصفح هو البرنامج اللي بيفتح المواقع (كروم أو إيدج). شريط العنوان بتكتب فيه عنوان الموقع، ومحرك البحث بيجيبلك نتايج لما تكتب كلام.</p>
+  <p><strong>المتصفح مش هو الإنترنت:</strong> المتصفح باب، والإنترنت المدينة.</p>
+
+  <h3>٦ قواعد للأمان</h3>
+  <ol>
+    <li>متكتبش اسمك الكامل ولا عنوانك ولا رقم تليفونك.</li>
+    <li>كلمة السر تخصك لوحدك، ومتقولهاش لحد.</li>
+    <li>متفتحش لينك جالك من حد متعرفهوش.</li>
+    <li>متبعتش صورك، ولا تقابل حد عرفته أونلاين.</li>
+    <li>متدفعش ولا تدخل بيانات كارت من غير إذن أهلك.</li>
+    <li>لو حاجة خضّتك أو ضايقتك، قول لشخص كبير فورًا.</li>
+  </ol>
+  <div class="gold">
+    <strong>القاعدة الذهبية:</strong> لو حد بيستعجلك أو بيخوّفك، ده سبب توقف مش سبب تكمل.
+  </div>
+  <p>حاجة كمان: لو موقع طلب منك تعمل حاجة مش مرتاح لها، اقفل الصفحة وارجع لها بعد ما تسأل شخص كبير. مش لازم ترد على طول.</p>
+
+  <h2>قاموس صغير</h2>
+  <table>
+    <thead><tr><th>المصطلح</th><th>معناه بكلام بسيط</th></tr></thead>
+    <tbody>
+      <tr><td>سطح المكتب</td><td>الشاشة الأولى اللي بتشوفها بعد التشغيل</td></tr>
+      <tr><td>الأيقونة</td><td>صورة صغيرة بتفتح برنامج أو ملف</td></tr>
+      <tr><td>المتصفح</td><td>برنامج بيفتح المواقع</td></tr>
+      <tr><td>كلمة السر</td><td>مفتاحك الشخصي، ليك لوحدك</td></tr>
+      <tr><td>النسخ</td><td>بتاخد صورة من الملف، والأصل بيفضل</td></tr>
+      <tr><td>القص</td><td>بتنقل الملف من مكانه</td></tr>
+      <tr><td>التخزين</td><td>المكان اللي الملفات بتفضل محفوظة فيه</td></tr>
+      <tr><td>الذاكرة</td><td>المكان اللي الشغل المفتوح دلوقتي بيشتغل فيه</td></tr>
+      <tr><td>نظام التشغيل</td><td>البرنامج الكبير اللي بيدير الجهاز</td></tr>
+    </tbody>
+  </table>
+
+  <h2>تمارين عملية</h2>
+  <p>اعمل التمارين دي على الجهاز. لو وقفت في خطوة، ارجع للقسم اللي بيشرحها فوق.</p>
+
+  <div class="ex">
+    <h3><span class="num">تمرين ١:</span> اكتب ٥ حاجات بتلمسها في الجهاز، وقول وظيفة كل واحدة.</h3>
+  </div>
+  <div class="ex">
+    <h3><span class="num">تمرين ٢:</span> افتح برنامج الرسام، اكتب اسمك، واحفظ الملف باسم «اسمك - رسم».</h3>
+  </div>
+  <div class="ex">
+    <h3><span class="num">تمرين ٣:</span> اعمل مجلد باسمك على سطح المكتب، واعمل جواه مجلد اسمه «حصص».</h3>
+  </div>
+  <div class="ex">
+    <h3><span class="num">تمرين ٤:</span> انسخ ملف من سطح المكتب إلى مجلد «حصص» بطريقتين: Ctrl+C وCtrl+V، وكليك يمين.</h3>
+  </div>
+  <div class="ex">
+    <h3><span class="num">تمرين ٥:</span> اكتب ٣ جمل: إيه الفرق بين الذاكرة والتخزين؟</h3>
+  </div>
+  <div class="ex">
+    <h3><span class="num">تمرين ٦:</span> اكتب موقف خطر ممكن تقابله أونلاين، وإيه اللي هتعمله لو حصل.</h3>
+  </div>
+
+  <div class="card">
+    <strong>لو خلصت بدري:</strong> اعمل مجلد اسمه «صوري» على سطح المكتب، وانقل له صورتين من مجلد التنزيلات. وبعدها ارجع راجع التمارين اللي وقفت فيها.
+  </div>
+
+  <h2>أنا أعرف أعمل</h2>
+  <p>علّم على كل بند لما تكون متأكد إنك تعمله لوحدك من غير مساعدة.</p>
+  <label class="check"><input type="checkbox"><span>أشغّل الجهاز وأقفله بالطريقة الصح</span></label>
+  <label class="check"><input type="checkbox"><span>أسمّي ٥ أجزاء من الجهاز ووظيفة كل واحد</span></label>
+  <label class="check"><input type="checkbox"><span>أفرّق بين الذاكرة والتخزين</span></label>
+  <label class="check"><input type="checkbox"><span>أفتح برنامج من زر ابدأ وأقفله</span></label>
+  <label class="check"><input type="checkbox"><span>أعمل مجلد وأغيّر اسمه</span></label>
+  <label class="check"><input type="checkbox"><span>أنسخ ملف وألزقه في مجلد</span></label>
+  <label class="check"><input type="checkbox"><span>أستخدم Ctrl+Z لما أغلط</span></label>
+  <label class="check"><input type="checkbox"><span>أفتح المتصفح وأبحث عن معلومة</span></label>
+  <label class="check"><input type="checkbox"><span>أقول ٣ قواعد من قواعد الأمان</span></label>
+
+  <h2>واجب البيت</h2>
+  <ol>
+    <li>اعمل مجلد باسمك، وحط فيه ٣ ملفات بأسماء واضحة (مش «ملف ١، ملف ٢»).</li>
+    <li>اكتب ٣ جمل عن مكونات جهازك، وابعتهم للمعلم قبل الحصة الجاية.</li>
+    <li>راجع قواعد الأمان الستة، واختار قاعدة واحدة وتقول ليه هي مهمة بالنسبالك.</li>
+  </ol>
+
+  <h2>الحصة الجاية</h2>
+  <p>ترتيب الملفات بشكل أسرع، وأول خطوة عملية في برنامج الوورد.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">أساسيات الكمبيوتر · الحصة الأولى · ٦٠ دقيقة</div>
+</footer>
+</body>
+</html>
